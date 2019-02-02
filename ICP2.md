@@ -1,6 +1,6 @@
 **Heartbeat Monitor with Thingspeak**
 
-**Introduction**
+**Introduction**\n
 This ICP is about networking several pieces of technology together to record, display, transmit, and remotely access the heartbeat of an individual finger sensor.
 
 **Objectives**
