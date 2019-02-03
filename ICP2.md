@@ -21,8 +21,7 @@ The first objective's dozen attempts were riddled with issues. We had to trouble
 The second objectives troubles came in the form of software issues. Several times we were having issues with transmitting data or connecting with the WiFi hotspot. However, the hotspot issues were quickly resolved by asking another group to allow us to use theirs, and it worked. After another hour of trouble shooting, we learned that a crucial line of code had been commented out, and after adding it to the working code, we were able to execute the project without flaw from there on.
 
 **Circuit Diagrams/Videos**
-
-
+See Code section.
 
 **Parameters**
 
