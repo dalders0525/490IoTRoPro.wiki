@@ -22,7 +22,7 @@ See Code section for videos and pictures.
 
 Parameters
 
-In this assignment we used an Arduino Uno, a temperature/humidity sensor, a dust sensor, a UV sensor, a light sensor and a barometer as our sensors. We also used an ESP8266, buttons, buzzers, an LCD screen, green and red LEDs, resistors, wires and a breadboard. ThingSpeak was used to transmit our data and then a small python script was used to pull that data and then push it to AdaFruit.
+In this assignment we used an Arduino Uno, a temperature/humidity sensor, a dust sensor, a UV sensor, a light sensor and a barometer as our sensors. We also used an ESP8266, buttons, buzzers, an LCD screen, green and red LEDs, resistors, wires and a breadboard. ThingSpeak was used to transmit our data and then a small python script was used to pull that data and then push it to AdaFruit. Finally, Interrupts were added to stop and resume the code.
 
 Evaluation & Discussion
 
