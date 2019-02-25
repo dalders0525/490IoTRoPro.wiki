@@ -18,7 +18,9 @@ python script running and a modification to our Arduino data sending code
 
 Circuit Diagram
 
-See Code section for videos and pictures.
+_See Code section for videos and pictures._
+Video Link: https://github.com/dalders0525/490IoTRoPro/tree/master/Lab1
+Diagram and Circuit Picture link: https://github.com/dalders0525/490IoTRoPro/tree/master/Lab1/Lab1IOT
 
 Parameters
 
