@@ -15,6 +15,7 @@ The node I had the most trouble with was the websocket. I kept getting an error 
 **Circuit Diagrams/Videos**
 
 _See Code section._
+https://github.com/dalders0525/490IoTRoPro/tree/master/ICPs/ICP5
 
 **Parameters**
 
