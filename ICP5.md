@@ -35,3 +35,4 @@ Nodes Used:
 
 **Evaluation, Discussion, Conclusion**
 
+The subject matter of this course is fun and interesting. Node-Red is a new way to program that I've never interacted with before as my experience lays exclusively with text based programming and LabVIEW. Node-Red will take some getting used to, but I could very easily see myself using it on personal projects in the future.
