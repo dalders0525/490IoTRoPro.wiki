@@ -15,6 +15,7 @@ With no hardware to use, this week's ICP was about troubleshooting solutions and
 **Circuit Diagrams/Videos**
 
 _See Code section._
+https://github.com/dalders0525/490IoTRoPro/tree/master/ICPs/ICP4
 
 **Parameters**
 
