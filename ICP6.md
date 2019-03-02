@@ -19,9 +19,9 @@ After the code was written and three LEDs hooked up, it was a matter of deployin
 **Circuit Diagrams/Videos**
 
 ICP6: Single LED Blink
-youtube link here
+https://www.youtube.com/watch?v=BrFBOaLmuo0&feature=youtu.be
 ICP6: Traffic Light Blinking
-youtube link here
+https://www.youtube.com/watch?v=94BD3tL5t-c&feature=youtu.be
 
 
 **Parameters**
