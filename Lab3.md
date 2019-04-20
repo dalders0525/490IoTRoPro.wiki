@@ -14,7 +14,8 @@ Use appropriate use of LED’s, buzzer’s and alerting system as previously exe
 **Approaches**
 We began by splitting the effort for the project into manageable parts. Daniel and Michael handled the hardware and back end programming with the Pi. Derrick took care of designing and programming the app using MIT’s App Inventor software. 
 
-Workflow Diagram/Code
+**Workflow Diagram/Code**
+
 See uploads.
 Youtube Video:
 
