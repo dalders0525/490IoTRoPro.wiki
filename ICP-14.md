@@ -15,10 +15,6 @@ I read through the lesson and downloaded Choregraphe but I was not able to conne
 The workflow for the ICP was in two parts; connecting to the robot and retrieving weather information from the internet. 
 To do this, we use an API key from openweathermap.org. I used the additional libraries to handle .json information, url traffic, and python. However, I was not able to get the robot to function as intended and the weekend ended up running out on me before I could finish.
 
-**Circuit**
-
-N/A
-
 **Parameters**
 
 NAO Robot
