@@ -22,8 +22,11 @@ N/A
 **Parameters**
 
 NAO Robot
+
 Choregraphe Suite
+
 Python
+
 openweathermap.org
 
 **Evaluation & Conclusion**
